@@ -1,4 +1,4 @@
-"""Teaching Multiplication by Anna, a Streamlit app.
+"""Teaching Multiplication by Anna Garayan, a Streamlit app.
 
 The whole app (lessons, times table and quiz) lives in index.html.
 This file shows that page full screen inside Streamlit.
@@ -7,7 +7,7 @@ from pathlib import Path
 
 import streamlit as st
 
-TITLE = "Teaching Multiplication by Anna"
+TITLE = "Teaching Multiplication by Anna Garayan"
 PAGE = Path(__file__).parent / "index.html"
 
 st.set_page_config(page_title=TITLE, page_icon="🍎", layout="wide")
