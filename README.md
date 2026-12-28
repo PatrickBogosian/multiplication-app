@@ -1,4 +1,4 @@
-# Teaching Multiplication by Anna Garayan
+# Teaching Multiplication Ms Garayan
 
 A times tables app for elementary students, covering 0 to 12: step-by-step
 lessons, a multiplication table and a 10-question quiz.
